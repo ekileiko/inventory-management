@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,9 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    submittedOrdersError: 'Failed to load submitted orders',
+    leadTimeDays: '{days} days',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -125,7 +129,10 @@ export default {
       totalValue: 'Total Value',
       status: 'Status',
       expectedDelivery: 'Expected Delivery',
-      actualDelivery: 'Actual Delivery'
+      actualDelivery: 'Actual Delivery',
+      total: 'Total',
+      submitted: 'Submitted',
+      leadTime: 'Lead Time'
     }
   },
 
@@ -206,7 +213,43 @@ export default {
     backordered: 'Backordered',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
-    adequate: 'Adequate'
+    adequate: 'Adequate',
+    submitted: 'Submitted'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Choose a budget to see prioritized restocking recommendations',
+    budgetTitle: 'Restocking Budget',
+    budgetLabel: 'Budget',
+    budgetSliderLabel: 'Restocking budget',
+    maxBudgetHint: 'Maximum recommended: {amount}',
+    stats: {
+      budget: 'Budget',
+      recommendedTotal: 'Recommended Total',
+      remaining: 'Remaining',
+      items: 'Items'
+    },
+    recommendations: 'Recommendations',
+    table: {
+      rank: 'Rank',
+      product: 'Product',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    leadTimeDays: '{days} days',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing order...',
+    orderSuccess: 'Order {orderNumber} was submitted.',
+    viewOrders: 'View in Orders',
+    orderError: 'Failed to place order',
+    orderRejected: 'The order was rejected. Refresh the recommendations and try again.',
+    loadError: 'Failed to load recommendations',
+    empty: 'The budget is too low to restock any item. Increase the budget to see recommendations.'
   },
 
   // Trends

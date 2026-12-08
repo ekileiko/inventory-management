@@ -102,5 +102,24 @@ export const api = {
   async getPurchaseOrderByBacklogItem(backlogItemId) {
     const response = await axios.get(`${API_BASE_URL}/purchase-orders/${backlogItemId}`)
     return response.data
+  },
+
+  // budget is optional: omit the param entirely to get the full unconstrained list
+  async getRestockRecommendations(budget) {
+    const params = {}
+    if (budget !== null && budget !== undefined) params.budget = budget
+
+    const response = await axios.get(`${API_BASE_URL}/restocking/recommendations`, { params })
+    return response.data
+  },
+
+  async createRestockOrder(payload) {
+    const response = await axios.post(`${API_BASE_URL}/restock-orders`, payload)
+    return response.data
+  },
+
+  async getRestockOrders() {
+    const response = await axios.get(`${API_BASE_URL}/restock-orders`)
+    return response.data
   }
 }
